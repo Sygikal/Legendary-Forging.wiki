@@ -14,14 +14,14 @@ Example forging recipe with offhand item
 }
 
 Example forging template recipe
-`{`
-  `"type": "legendaryforging:templated_forging",`
-  `"input": {`
-    `"item": "minecraft:stick"`
-  `},`
-  `"output": {`
-    `"item": "minecraft:diamond_sword"`
-  `},`
-  `"template": "legendaryforging:blade_tip",`
-  `"depletes_template": false`
-`}```
+```{
+  "type": "legendaryforging:templated_forging",
+  "input": {
+    "item": "minecraft:stick"
+  },
+  "output": {
+    "item": "minecraft:diamond_sword"
+  },
+  "template": "legendaryforging:blade_tip",
+  "depletes_template": false
+}```
