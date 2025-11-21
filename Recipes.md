@@ -14,8 +14,7 @@ Example forging recipe with offhand item
 }```
 
 Example forging template recipe
-```
-{
+```{
   "type": "legendaryforging:templated_forging",
   "input": {
     "item": "minecraft:stick"
@@ -25,5 +24,4 @@ Example forging template recipe
   },
   "template": "legendaryforging:blade_tip",
   "depletes_template": false
-}
-```
+}```
