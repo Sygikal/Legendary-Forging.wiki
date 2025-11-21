@@ -1,4 +1,5 @@
 Example forging recipe with offhand item
+```
 {
   "type": "legendaryforging:forging",
   "input": {
@@ -12,9 +13,10 @@ Example forging recipe with offhand item
   },
   "hits": 10
 }
-
+```
 Example forging template recipe
-```{
+```
+{
   "type": "legendaryforging:templated_forging",
   "input": {
     "item": "minecraft:stick"
