@@ -24,4 +24,5 @@ Example forging template recipe
   },
   "template": "legendaryforging:blade_tip",
   "depletes_template": false
-}```
+}
+```
